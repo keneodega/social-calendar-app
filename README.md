@@ -106,3 +106,4 @@ Optional: Configure a custom domain in Vercel and, if needed, add the redirect U
 ## License
 
 Private.
+# social-calendar-app
